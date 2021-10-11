@@ -19,7 +19,7 @@
 1. Bootstrap Volto project
 
    ```
-   yo @plone/volto custom-frontend --skip-install --no-interactive
+   yo @plone/volto custom-frontend --skip-install --addon @eeacms/volto-eea-kitkat --workspace src/addons/*
    ```
 
 1. Run bootstrap

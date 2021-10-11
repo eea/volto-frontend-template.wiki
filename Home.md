@@ -14,18 +14,18 @@
 
    ```
    git clone https://github.com/eea/custom-frontend
+   cd custom-frontend
    ```
 
 1. Bootstrap Volto project
 
    ```
-   yo @plone/volto custom-frontend --skip-install --addon @eeacms/volto-eea-kitkat --workspace src/addons/*
+   yo @plone/volto --skip-install --addon @eeacms/volto-eea-kitkat --workspace src/addons/*
    ```
 
 1. Run bootstrap
 
    ```
-   cd custom-frontend
    node bootstrap
    ```
 

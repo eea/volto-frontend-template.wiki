@@ -37,3 +37,16 @@
    git commit -m "Initial commit"
    git push
    ```
+
+1. Create branch develop from branch master and add branch protections ( Settings -> Brancher -> Branch protection rules -> Add rule ):
+
+   * `develop` - no check-boxes need to be checked, this is added to protect the branch from deletion. Optional - check "Allow force pushes"
+   * `master` - mandatory to check this 5 boxes to setup the Automated Releases:
+       ```
+       Require a pull request before merging:
+         Require approvals 
+         Dismiss stale pull request approvals when new commits are pushed 
+
+       Require status checks to pass before merging 
+         Require branches to be up to date before merging 
+       ```

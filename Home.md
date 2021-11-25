@@ -26,7 +26,6 @@
 1. Run bootstrap
 
    ```
-   npm install ejs
    node bootstrap
    ```
 

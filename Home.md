@@ -23,6 +23,8 @@
    yo @plone/volto --skip-install --addon @eeacms/volto-eea-kitkat --workspace src/addons/*
    ```
 
+   * You can also provide `--volto 14.0.0-alpha.35` if you want a specific [Volto version](https://github.com/plone/volto/releases)
+
 1. Run bootstrap
 
    ```

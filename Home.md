@@ -26,6 +26,7 @@
 1. Run bootstrap
 
    ```
+   npm install ejs
    node bootstrap
    ```
 
@@ -37,6 +38,29 @@
    git commit -m "Initial commit"
    git push
    ```
+
+1. Install:
+
+   ```
+   yarn
+   ```
+
+1. Run:
+
+   * Start backend:
+
+       ```
+       docker pull eeacms/plone-backend
+       docker run -it --rm -e SITE=Plone -e PROFILES=eea.kitkat:default -p 8080:8080 eeacms/plone-backend
+       ```
+
+   * Start frontend:
+
+       ```
+       yarn start
+       ```
+
+   * Go to http://localhost:3000
 
 1. Create branch develop from branch master and add branch protections ( Settings -> Brancher -> Branch protection rules -> Add rule ):
 

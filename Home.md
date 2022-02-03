@@ -20,7 +20,6 @@
 1. Bootstrap Volto project
 
    ```
-   npm install ejs
    yo @plone/volto --skip-install --addon @eeacms/volto-eea-kitkat --workspace src/addons/*
    ```
 

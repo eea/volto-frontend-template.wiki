@@ -21,6 +21,7 @@
 
    ```
    npm install ejs
+   rm -rf package.json package-lock.json
    yo @plone/volto --skip-install --addon @eeacms/volto-eea-kitkat --workspace src/addons/*
    ```
 
@@ -74,5 +75,5 @@
          Dismiss stale pull request approvals when new commits are pushed 
 
        Require status checks to pass before merging 
-         Require branches to be up to date before merging 
+       Require branches to be up to date before merging 
        ```

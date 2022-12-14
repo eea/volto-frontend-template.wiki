@@ -64,6 +64,16 @@
 
    * Go to http://localhost:3000
 
+1. Run Cypress tests
+
+   * Add missing dev dependencies:
+
+       ```
+       yarn add --dev @cypress/code-coverage
+       yarn add --dev cypress-fail-fast
+       yarn cypress:open
+       ```
+
 1. Create branch develop from branch master and add branch protections ( Settings -> Brancher -> Branch protection rules -> Add rule ):
 
    * `develop` - no check-boxes need to be checked, this is added to protect the branch from deletion. Optional - check "Allow force pushes"

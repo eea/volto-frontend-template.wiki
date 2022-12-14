@@ -53,8 +53,7 @@
    * Start backend:
 
        ```
-       docker pull eeacms/plone-backend
-       docker run -it --rm -e SITE=Plone -e PROFILES=eea.kitkat:default -p 8080:8080 eeacms/plone-backend
+       docker-compose up -d
        ```
 
    * Start frontend:

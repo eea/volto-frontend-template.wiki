@@ -53,7 +53,7 @@
    * Start backend:
 
        ```
-       docker-compose up -d
+       docker-compose up
        ```
 
    * Start frontend:

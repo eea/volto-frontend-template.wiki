@@ -20,7 +20,7 @@
 1. Bootstrap Volto project
 
    ```
-   npm install ejs
+   npm install ejs sharp png-to-ico xml2js 
    rm -rf package.json package-lock.json
    yo @plone/volto --skip-install --addon @eeacms/volto-eea-kitkat --workspace src/addons/*
    ```
@@ -86,3 +86,24 @@
        Require status checks to pass before merging 
        Require branches to be up to date before merging 
        ```
+1. To convert a SVG file to a PNG file run:
+
+       node bootstrap svgtopng 'initialSVGPath.svg' 'outputPNGPath.png'
+   * `initialSVGPath.svg` - the path to the initial SVG file
+   * `outputPNGPath.png` - the path where the resulted PNG file will be saved
+
+1. To resize a PNG run:
+ 
+       node bootstrap resizepng 'intialPNGpath.png' 'width,height' 'outputPNGPath.png'
+
+   * `intialPNGpath.png` - the path to the initial PNG
+   * `width,height` - two values for the desired width and height
+   * `outputPNGPath.png` - the path where the resulted PNG file will be saved
+
+1. To change the background color of a PNG run:
+
+       node bootstrap chagebackgroundcolor 'public/testIcon.png' 'r,g,b' 'public/background.png'
+
+   * `public/testIcon.png` - the path to the initial PNG
+   * `r,g,b` - RGB values to set the desired color
+   * `public/background.png` - the path where the resulted PNG file will be saved

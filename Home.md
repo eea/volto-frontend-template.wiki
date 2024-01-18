@@ -26,6 +26,7 @@
    ```
 
    * You can also provide `--volto 14.0.0-alpha.35` if you want a specific [Volto version](https://github.com/plone/volto/releases). By default the latest stable version will be used.
+   * It is recommended to generate with `--volto 16.30.1` and `@plone/generator-volto@6.2.5` as installed generator.
 
 1. Run bootstrap
 
